@@ -1,0 +1,12 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+.kotlin/
+
+# Assinatura de release (NUNCA versionar / faça backup!)
+keystore/
+keystore.properties
+*.jks

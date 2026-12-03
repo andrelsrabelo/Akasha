@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100" width="160" height="100" role="img" aria-label="Marvel">
+  <rect x="0" y="0" width="160" height="100" rx="18" ry="18" fill="#ED1D24"/>
+  <text
+    x="80"
+    y="70"
+    text-anchor="middle"
+    fill="#FFFFFF"
+    font-family="Impact, 'Arial Narrow', 'Helvetica Neue', Arial, sans-serif"
+    font-weight="900"
+    font-size="44"
+    letter-spacing="-1.5"
+    textLength="138"
+    lengthAdjust="spacingAndGlyphs"
+  >MARVEL</text>
+  <rect x="0.75" y="0.75" width="158.5" height="98.5" rx="17.25" ry="17.25" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+</svg>

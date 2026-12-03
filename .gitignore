@@ -1,0 +1,26 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+*.log
+*.apk
+*.jks
+apk/
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+app-android/.gradle/
+app-android/.kotlin/
+app-android/build/
+app-android/app/build/
+app-android/apk/
+app-android/local.properties
+app-android/keystore/
+app-android/keystore.properties
+
+# Binários de release/bundle: nunca versionar (Plano §8.1)
+*.aab
+app-android/app/release/
+app-android/app/build/outputs/
