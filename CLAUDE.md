@@ -4,6 +4,8 @@
 Reescrita 100% nativa em **Kotlin + Jetpack Compose + Material 3** de um leitor pessoal de HQs, Mangás (`.cbz`, `.zip`, `.pdf`) e Livros.
 O app opera em arquitetura **Híbrida (Local-First + Supabase)** para garantir abertura instantânea e uso offline no Android, mantendo evolução de leitura, anotações e configurações sincronizadas com a versão Web/PC.
 
+Nome do projeto: **Akasha** (a pasta local ainda se chama `Alexandria`). Repositório público: https://github.com/andrelsrabelo/Akasha (branch `main`; commits com o e-mail noreply do GitHub). Chaves/URLs só no `.env` (ignorado). Identificadores internos que guardam dados seguem com "alexandria" de propósito (`alexandria.db`, `alexandria_download_key`, `alexandria_db` do Web, `com.alexandria.comics`).
+
 Mapa do repositório: app nativo em `app-android/`; documentação em `docs/` (`ARCHITECTURE.md`, `FEATURES.md`, `PLANO-DE-CORRECOES.md`); SQL em `supabase/` (`aplicar_todas_migrations.sql` junta tudo); imagens de marca, logos-fonte das editoras e telas do Stitch em `design/`; APKs antigos em `apk/` (novos em `app-android/apk/`); app Web na raiz (`src/`, `public/`) com Capacitor legado em `android/`.
 
 ---
